@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portal-frame-bim-data"
+version = "0.1.0"
+description = "Synthetic paired drawings and IFC models for portal-frame structures"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "ifcopenshell==0.8.5",
+    "matplotlib>=3.8,<4",
+    "numpy>=1.26,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8,<10",
+]
+
+# 安装后可直接用这些命令（pip install -e .）；未安装时用 python -m portal_bim.<...>
+[project.scripts]
+bim-generate = "portal_bim.cli.generate_data:main"
+bim-audit = "portal_bim.audit.audit_dataset:main"
+bim-draw-solid = "portal_bim.drawing.draw_ifc:main"
+bim-annotate = "portal_bim.drawing.draw_annotations:main"
+bim-labels = "portal_bim.params.export_training_labels:main"
+bim-parameters = "portal_bim.params.building_parameters:main"
+bim-reading-baseline = "portal_bim.experiment.reading_baseline:main"
+bim-vlm-read = "portal_bim.experiment.vlm_reader:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"

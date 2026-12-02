@@ -1,0 +1,10 @@
+name: PFSDG
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - ifcopenshell=0.8.5
+  - pythonocc-core>=7.8,<8
+  - matplotlib>=3.8,<4
+  - numpy>=1.26,<3
+  - pytest>=8,<10
