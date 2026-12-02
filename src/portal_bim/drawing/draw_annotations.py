@@ -24,9 +24,10 @@ def _format_mm(value):
 
 def _font():
     from matplotlib.font_manager import FontProperties, findfont
-    local = Path("C:/Windows/Fonts/simsun.ttc")
-    if local.is_file():
-        return FontProperties(fname=str(local))
+    for local in (Path("C:/Windows/Fonts/simsun.ttc"),
+                  Path("/mnt/c/Windows/Fonts/simsun.ttc")):   # 后者用于 WSL
+        if local.is_file():
+            return FontProperties(fname=str(local))
     # Explicit error is preferable to publishing a drawing with missing glyphs.
     for family in ("Noto Sans CJK SC", "Source Han Sans SC", "SimSun"):
         try:
