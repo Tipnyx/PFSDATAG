@@ -122,7 +122,11 @@ def resolve_layout(p, config):
     posts={}
     for side in ('front','rear'):
         ds=[v for v in parsed if v['wall']==side]
-        base=axes if 'transverse_axes_m' in cfg else [-h+span*i/math.ceil(span/5) for i in range(math.ceil(span/5)+1)]
+        # 端点必须精确落在 ±h：`-h+span*i/n` 逐点累加时最后一个点会差 1e-14 左右，
+        # 既可能被下面的 "outside span" 判掉，也会跟显式加入的 ±h 形成近重合的"两根柱"，
+        # 再被最后的重叠检查判成 "too close"。所以首尾直接取 ±h，只插值中间点。
+        n=math.ceil(span/5)
+        base=axes if 'transverse_axes_m' in cfg else [-h]+[-h+span*i/n for i in range(1,n)]+[h]
         positions=ordered(raw_posts.get(side,base),'gable_posts_m.'+side,.2)
         if any(v< -h or v>h for v in positions):raise ValueError('Gable post outside span')
         kept=[]
