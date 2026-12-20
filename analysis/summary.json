@@ -1,0 +1,167 @@
+{
+  "n_samples": 500,
+  "n_with_annotations": 500,
+  "span": {
+    "min": 12.1,
+    "median": 24.2,
+    "max": 35.9
+  },
+  "eave": {
+    "min": 4.5,
+    "median": 7.1,
+    "max": 10.0
+  },
+  "members_total": {
+    "min": 361,
+    "median": 690.0,
+    "max": 1175
+  },
+  "mass_total_t": {
+    "median": 35.3800875,
+    "sum": 18664.505794
+  },
+  "mass_per_m2": {
+    "p5": 31.3183,
+    "median": 49.48,
+    "p95": 82.49624999999996,
+    "min": 23.443,
+    "max": 134.079
+  },
+  "mass_share_top": {
+    "mass_rafter": 0.35977623736342573,
+    "mass_main_column": 0.21149125215165546,
+    "mass_roof_purlin": 0.11920055231901265,
+    "mass_gable_post": 0.07807734757469859,
+    "mass_gable_girt": 0.06089341923151234,
+    "mass_wall_girt": 0.059384625383235766,
+    "mass_door_jamb": 0.031123014306120304,
+    "mass_base_plate": 0.021529467298001863,
+    "mass_eave_strut": 0.009504128552336481,
+    "mass_eaves_end_plate": 0.0065566391997498325
+  },
+  "spearman_kgm2_span": -0.32611299566648283,
+  "spearman_members_span": 0.3789583885398338,
+  "ridge_residual_max": 0.0,
+  "defects": {
+    "gc_clashes": 0,
+    "gc_invalid_parts": 0,
+    "gc_joint_overlaps": 0,
+    "gc_connection_gaps": 0,
+    "gc_unrooted": 0,
+    "gc_roof_clearance_errors": 0,
+    "ann_text_collisions": 0,
+    "ann_text_geometry_collisions": 0,
+    "ann_outside_page": 0
+  },
+  "ann_text_median": {
+    "front": 36.0,
+    "side": 32.0,
+    "plan": 23.0,
+    "front_endwall": 35.0
+  },
+  "n_missing_engineering": 0,
+  "missing_counts": {
+    "has_engineering": 0,
+    "has_joints": 0,
+    "has_endwalls": 0,
+    "has_single_frame": 0,
+    "has_bracing": 0
+  },
+  "outliers": {
+    "kg_m2_top": [
+      {
+        "sample_id": 2,
+        "span": 17.3,
+        "kg_m2": 134.079,
+        "n_frames": 5
+      },
+      {
+        "sample_id": 485,
+        "span": 17.8,
+        "kg_m2": 119.598,
+        "n_frames": 4
+      },
+      {
+        "sample_id": 144,
+        "span": 12.6,
+        "kg_m2": 118.365,
+        "n_frames": 5
+      },
+      {
+        "sample_id": 67,
+        "span": 17.4,
+        "kg_m2": 101.971,
+        "n_frames": 4
+      },
+      {
+        "sample_id": 380,
+        "span": 12.9,
+        "kg_m2": 99.893,
+        "n_frames": 7
+      }
+    ],
+    "bytes_top": [
+      {
+        "sample_id": 431,
+        "members": 1175,
+        "bytes_mb": 49.175096
+      },
+      {
+        "sample_id": 70,
+        "members": 1175,
+        "bytes_mb": 49.160524
+      },
+      {
+        "sample_id": 199,
+        "members": 1089,
+        "bytes_mb": 47.367994
+      },
+      {
+        "sample_id": 461,
+        "members": 1105,
+        "bytes_mb": 47.338964
+      },
+      {
+        "sample_id": 407,
+        "members": 1105,
+        "bytes_mb": 47.338253
+      }
+    ],
+    "ann_min": [
+      {
+        "sample_id": 200,
+        "text": 165
+      },
+      {
+        "sample_id": 492,
+        "text": 165
+      },
+      {
+        "sample_id": 201,
+        "text": 166
+      }
+    ]
+  },
+  "total_bytes_gb": 15.878760254,
+  "section_variety": {
+    "column": 10,
+    "rafter": 10,
+    "purlin": 5
+  },
+  "role_counts_total": {
+    "main_column": 6426,
+    "rafter": 6426,
+    "roof_purlin": 49398,
+    "wall_girt": 24624,
+    "gable_post": 5276,
+    "bolt": 38556,
+    "base_plate": 11702
+  },
+  "n_members_rows": 346610,
+  "n_generated_exports": 288,
+  "n_kept_exports": 212,
+  "n_checked_source_files": 21501,
+  "source_files_unchanged": true,
+  "ann_median_old": 185.0,
+  "ann_median_new": 184.0
+}

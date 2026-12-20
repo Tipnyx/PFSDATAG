@@ -7,3 +7,9 @@ __pycache__/
 .env.local
 
 dataset/
+dataset_500/
+
+analysis/figures
+analysis/run.md
+
+.gitignore
