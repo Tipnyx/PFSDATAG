@@ -1,0 +1,7 @@
+numpy>=1.26,<3
+matplotlib>=3.8,<4
+openpyxl>=3.1,<4
+Pillow>=9
+# For --mode png and --mode both
+opencv-python-headless>=4.8
+scipy>=1.10
